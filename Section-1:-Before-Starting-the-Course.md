@@ -83,7 +83,7 @@ Focus lectures belongs to own adventrue to save your time
   - [The Product Development process](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#3-the-product-development-process)
   - [Getting deeper into the Product Development Process](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#4-getting-deeper-into-the-product-development-process) 
   - [What is "Lean product development"?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#5-what-is-lean-product-development)
-  - What is Waterfall development?
+  - [What is Waterfall development?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#9-what-is-waterfall-development)
 - Ideas and User Needs
   - Where ideas come from as a PM
   - Getting to the real user needs
@@ -135,7 +135,7 @@ Focus lectures belongs to own adventrue to save your time
 - [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is "Lean product development"?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#5-what-is-lean-product-development)
   - [What is "Agile"?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#6-what-is-agile)
-  - What is Waterfall development?
+  - [What is Waterfall development?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#9-what-is-waterfall-development)
 - Competitive & Market analysis
   - What's a feature table?
   - Putting together a feature table
