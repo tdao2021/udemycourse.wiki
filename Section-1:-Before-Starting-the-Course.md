@@ -8,7 +8,7 @@ Focus lectures belongs to own adventrue to save your time
 ### Total time: 6~ hours
 ### Lectures 
 - Introduction to Product Development
-  - What is a Product?
+  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
   - Product vs Project Management
 - Introduction to Product Development 
   - The four major phases of the Product Lifecycle
@@ -74,8 +74,8 @@ Focus lectures belongs to own adventrue to save your time
 ### Total time: 4~ hours
 ### Lectures 
 - Introduction to Product Management
-  - What is a Product Manager?
-  - What is a Product?
+  - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
+  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
   - Three different types of product manager roles
   - Product vs Project Management
 - Introduction to Product Development
@@ -163,8 +163,8 @@ Focus lectures belongs to own adventrue to save your time
 ### Total time:   2~ hours
 ### Lectures 
 - Introduction to Product Development
-  - What is a Product Manager?
-  - What is a Product? 
+  - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
+  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
 - Introduction to Product Development 
   - The four major phases of the Product Lifecycle 
   - The Product Development process 
