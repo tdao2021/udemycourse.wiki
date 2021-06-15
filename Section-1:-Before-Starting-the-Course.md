@@ -40,7 +40,7 @@ Focus lectures belongs to own adventrue to save your time
   - How to run a customer interview correctly
   - Good questions, bad questions
   - Building user personas off your interviews
- - Conceptualizing the solution
+- Conceptualizing the solution
   - Introduction to wireframing
   - Wireframe, mockup, prototype
   - Let's jump into sketching
