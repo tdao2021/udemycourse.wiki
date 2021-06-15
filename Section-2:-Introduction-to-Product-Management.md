@@ -59,9 +59,7 @@
 | The method by which they reach their goals is not defined, it's up to them and their team  | |
 |As a PRODUCT manager, you have to have the skill of PROJECT management in order to manage the execution of the product||
 
-# A Day in the Life
-
-
 # Why Product Management is Awesome
-
+- Product management is easily one of the coolest and most fun positions you could have at a tech company or really any other company for that matter.
+- Product managers also get to directly affect every single part of the business, and they interact with every key person on every team, from marketing to sales to legal and engineering and even design all the way up to executives and oftentimes the investors or the board members. To top it all off, product managers have incredible career potential and even get paid the same as engineers in the tech industry.
 
