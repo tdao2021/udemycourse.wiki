@@ -7,7 +7,7 @@ Focus lectures belongs to own adventrue to save your time
 ## 1. I don't want a job as a PM, but I would like to learn the discipline of Product Management
 ### Total time: 6~ hours
 ### Lectures 
-- Introduction to Product Development
+- [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
   - Product vs Project Management
 - Introduction to Product Development 
@@ -73,7 +73,7 @@ Focus lectures belongs to own adventrue to save your time
 ## 2. I want to learn the essentials. Nothing extra
 ### Total time: 4~ hours
 ### Lectures 
-- Introduction to Product Management
+- [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
   - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
   - Three different types of product manager roles
@@ -134,7 +134,7 @@ Focus lectures belongs to own adventrue to save your time
 ## 3. I'm just browsing. Take me to the action!
 ### Total time:  2~ hours
 ### Lectures 
-- Introduction to Product Development
+- [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - What is "Lean product development"?
   - What is "Agile"?
   - What is Waterfall development?
@@ -162,7 +162,7 @@ Focus lectures belongs to own adventrue to save your time
 ## 4. I'm really busy so give me a really short version of the course
 ### Total time:   2~ hours
 ### Lectures 
-- Introduction to Product Development
+- [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
   - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
 - Introduction to Product Development 
