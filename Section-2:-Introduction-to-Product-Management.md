@@ -27,9 +27,31 @@
 - The PM has to get feedback from users and analyze the data in order to adapt the product
 
 # How to Think About the Type of PM You Want to Be
+### Internal PM
+- Great for starting out
+- Learn a lot about technology
+- Integrate with other systems
+- Do a lot of project management
+- Less risk
+- Small number of users
+ 
+### Consumer PM  
+- Uncertainty and pressure
+- Millions of users
+- Multiple platforms
+- High risk, the company can lose money
+- Have to do extensive user testing
+- Learn a lot
 
+### Business to business PM (SAAS PM)
+- Good introduction role
+- Small number of users
+- Can be flexible and creative
+- Priorities weighed by $$$
+- Tight deadlines
+- One or very few platforms
 
-# How to Think About the Type of PM You Want to Be
+# Product Management vs. Project Management
 
 
 # A Day in the Life
