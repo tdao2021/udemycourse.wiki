@@ -1,11 +1,30 @@
-# What is a Product Manager?
-
+# What is a Product Manager (PM) ?
+- The role of the PM and their exact responsibilities change across different industries and different companies
+- PM is not a manager of anybody
+- PM is a communicator that puts all the pieces together by getting feedback from everyone else
+- PM is a communications hub, a prioritizer, a researcher, a presenter, but most importantly, they're responsible for the ultimate success of the product
 
 # What is a Product ?
-
+- A product could be anything
+- The PM is not always in charge of an entire product, but of certain sections of it
+- A specific feature can be assigned to an entire feature team to develop it
+- PMs can also be split up by platform
+- Example: The news feed is a product, the user profile is a product, messaging and commenting,those are both products too. Every single one of these products is managed by a product manager and worked on by them and a team of designers and engineers which, again, are called product teams or feature teams. 
 
 # Three Different Types of Product Manager Roles
-
+- There are 3 types of product managers
+- The difference between them is that they have different stakeholders
+- Stakeholders are the people who have input into what you are building. Examples: users, shareholders, lawyers, marketing
+## 1.Internal product manager
+- Builds tools for other people inside the company
+## 2.Business to business product manager
+- The clients are other companies
+- The PM interacts with the sales people of the company
+## 3.Business to consumer product manager
+- The most common
+- The client is the average consumer
+- It requires a lot of vision and creativity
+- The PM has to get feedback from users and analyze the data in order to adapt the product
 
 # How to Think About the Type of PM You Want to Be
 
