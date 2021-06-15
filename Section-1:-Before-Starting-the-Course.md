@@ -3,9 +3,10 @@ This course is made to answer the question : How do I become a product manager a
 
 # Choose own adventure
 Focus lectures belongs to own adventrue to save your time
-1. I don't want a job as a PM, but I would like to learn the discipline of Product Management
-# Total time: 6~ hours
-# Lectures 
+
+## 1. I don't want a job as a PM, but I would like to learn the discipline of Product Management
+### Total time: 6~ hours
+### Lectures 
 - Introduction to Product Development
   - What is a Product?
   - Product vs Project Management
@@ -68,13 +69,14 @@ Focus lectures belongs to own adventrue to save your time
   - Why learn technology?
   - Understanding the front end, back end,and tech stacks
   - Understanding APIs
-2. I want to learn the essentials. Nothing extra
+
+### 2. I want to learn the essentials. Nothing extra
 
 
 
-3. I'm just browsing. Take me to the action!
+### 3. I'm just browsing. Take me to the action!
 
 
-4. I'm really busy so give me a really short version of the course
+### 4. I'm really busy so give me a really short version of the course
 
 
