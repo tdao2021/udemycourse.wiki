@@ -52,7 +52,12 @@
 - One or very few platforms
 
 # Product Management vs. Project Management
-
+|Product Management  | Project Management |
+| ------------- | ------------- |
+|Product managers are responsible for the success of the product |Project managers are responsible for accomplishing a project, not a goal|
+| Success is defined by KPI or metrics  | A project usually has a timeline and a budget as a constraint |
+| The method by which they reach their goals is not defined, it's up to them and their team  | |
+|As a PRODUCT manager, you have to have the skill of PROJECT management in order to manage the execution of the product||
 
 # A Day in the Life
 
