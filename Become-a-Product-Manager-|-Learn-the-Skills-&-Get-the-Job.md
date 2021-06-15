@@ -2,7 +2,7 @@
 
 [Section 1: Before Starting the Course](https://github.com/tdao2021/udemycourse/wiki/Section-1:-Before-Starting-the-Course)
 
-Section 2: Introduction to Product Management
+[Section 2: Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
 
 Section 3: Introduction to Product Development
 
