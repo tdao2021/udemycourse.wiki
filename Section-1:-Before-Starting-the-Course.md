@@ -160,6 +160,49 @@ Focus lectures belongs to own adventrue to save your time
   - Understanding APIs
 
 ## 4. I'm really busy so give me a really short version of the course
-### Total time: 
+### Total time:   2~ hours
 ### Lectures 
-
+- Introduction to Product Development
+  - What is a Product Manager?
+  - What is a Product? 
+- Introduction to Product Development 
+  - The four major phases of the Product Lifecycle 
+  - The Product Development process 
+  - Getting deeper into the Product
+  - Development Process
+- Ideas and user needs
+  - Getting to the real user needs 
+- Competitive & Market analysis 
+  - Direct / Indirect / Potential competitors & their impact 
+  - The last 3 criteria for understanding competitors
+  - What do we ultimately care about as a PM?
+- Customer Development
+  - What is customer development?
+  - The 4 types of interviews 
+  - How to run a customer interview correctly
+  - The Product manager & the data diet
+- Conceptualizing the solution
+  - Introduction to wireframing 
+  - Let's jump into sketching 
+  - Using POP
+- Iterating on your product with Metrics
+  - Introduction to Metrics
+  - Let's get into Epic specs
+  - Metrics of all kinds 
+  - How to pick good metrics
+  - Tracking your metrics in practice
+- Building the product - Project Management for PMs
+  - Introduction to Epics
+  - Let's get into Epic specs
+  - User stories and acceptance criteria
+  - Roadmapping
+  - Prioritization
+  - Estimations and velocity
+- Working with people and stakeholders
+  - General communication skills
+  - Working with engineers
+  - Working with designers
+- Technology for product managers
+  - Why learn technology?
+  - Understanding the front end, back end,and tech stacks
+  - Understanding APIs
