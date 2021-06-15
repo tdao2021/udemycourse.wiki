@@ -1,3 +1,5 @@
+# Course Index
+
 Section 1: Before Starting the Course
 
 Section 2: Introduction to Product Management
