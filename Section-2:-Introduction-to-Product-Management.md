@@ -15,12 +15,12 @@
 - There are 3 types of product managers
 - The difference between them is that they have different stakeholders
 - Stakeholders are the people who have input into what you are building. Examples: users, shareholders, lawyers, marketing
-## 1.Internal product manager
+### 1.Internal product manager
 - Builds tools for other people inside the company
-## 2.Business to business product manager
+### 2.Business to business product manager
 - The clients are other companies
 - The PM interacts with the sales people of the company
-## 3.Business to consumer product manager
+### 3.Business to consumer product manager
 - The most common
 - The client is the average consumer
 - It requires a lot of vision and creativity
