@@ -70,13 +70,72 @@ Focus lectures belongs to own adventrue to save your time
   - Understanding the front end, back end,and tech stacks
   - Understanding APIs
 
-### 2. I want to learn the essentials. Nothing extra
+## 2. I want to learn the essentials. Nothing extra
+### Total time: 4~ hours
+### Lectures 
+- Introduction to Product Management
+  - What is a Product Manager?
+  - What is a Product?
+  - Three different types of product manager roles
+  - Product vs Project Management
+- Introduction to Product Development
+  - The four major phases of the Product Lifecycle
+  - Product lifecycle phases: Real world examples
+  - The Product Development process
+  - Getting deeper into the Product
+  - Development Process
+  - What is "Lean product development"?
+  - What is Waterfall development?
+- Ideas and User Needs
+  - Where ideas come from as a PM
+  - Getting to the real user needs
+- Competitive & Market analysis
+  - Introduction to Finding competitors
+  - Direct / Indirect / Potential competitors & their impact
+  - The 5 criteria for understanding competitors
+  - The last 3 criteria for understanding competitors
+  - What's a feature table?
+  - Putting together a feature table
+  - Monitoring competitors
+- Customer Development
+  - What is customer development?
+  - Who you should talk to
+  - How to get them to talk
+  - How to run a customer interview correctly
+  - Good questions, bad questions
+  - Building user personas off your interviews
+  - The Product Manager & the data diet
+- Conceptualizing the solution
+  - Introduction to wireframing
+  - Let's jump into sketching
+  - Intro to Balsamiq
+- Iterating on your product with Metrics
+  - Introduction to Metrics
+  - Metrics of all kinds
+  - Real life examples of metrics
+  - How to pick good metrics
+  - Tracking your metrics in practice
+- Building the product - Project Management for PMs
+  - Introduction to Epics
+  - Let's get into Epic specs
+  - User stories and acceptance criteria
+  - Roadmapping
+  - Prioritization
+  - Estimations and velocity
+- Working with people and stakeholders
+  - General communication skills
+  - Working with engineers
+  - Working with designers
+- Technology for product managers
+  - Why learn technology?
+  - Understanding the front end, back end,and tech stacks
+  - Understanding APIs
 
+## 3. I'm just browsing. Take me to the action!
+### Total time: 
+### Lectures 
 
-
-### 3. I'm just browsing. Take me to the action!
-
-
-### 4. I'm really busy so give me a really short version of the course
-
+## 4. I'm really busy so give me a really short version of the course
+### Total time: 
+### Lectures 
 
