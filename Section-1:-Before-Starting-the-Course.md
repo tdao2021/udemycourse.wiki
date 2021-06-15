@@ -65,7 +65,7 @@ Focus lectures belongs to own adventrue to save your time
   - General communication skills
   - Working with engineers
   - Working with designers
- - Technology for product managers
+- Technology for product managers
   - Why learn technology?
   - Understanding the front end, back end,and tech stacks
   - Understanding APIs
