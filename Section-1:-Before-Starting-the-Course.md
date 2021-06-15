@@ -9,7 +9,7 @@ Focus lectures belongs to own adventrue to save your time
 ### Lectures 
 - [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
-  - Product vs Project Management
+  - [Product Management vs Project Management] (https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#product-management-vs-project-management)
 - Introduction to Product Development 
   - The four major phases of the Product Lifecycle
   - Product lifecycle phases: Real world examples
@@ -76,8 +76,8 @@ Focus lectures belongs to own adventrue to save your time
 - [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
   - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
   - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
-  - Three different types of product manager roles
-  - Product vs Project Management
+  - [Three different types of product manager roles] (https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#three-different-types-of-product-manager-roles)
+  - [Product Management vs Project Management] (https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#product-management-vs-project-management)
 - Introduction to Product Development
   - The four major phases of the Product Lifecycle
   - Product lifecycle phases: Real world examples
