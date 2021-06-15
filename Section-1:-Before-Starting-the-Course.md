@@ -132,8 +132,32 @@ Focus lectures belongs to own adventrue to save your time
   - Understanding APIs
 
 ## 3. I'm just browsing. Take me to the action!
-### Total time: 
+### Total time:  2~ hours
 ### Lectures 
+- Introduction to Product Development
+  - What is "Lean product development"?
+  - What is "Agile"?
+  - What is Waterfall development?
+- Competitive & Market analysis
+  - What's a feature table?
+  - Putting together a feature table
+  - Practice building a feature table
+  - Analyze specific features 
+- Customer Development
+  - Building user personas off your interviews
+  - Real world example of a user persona
+- Conceptualizing the solution
+  - Introduction to wireframing 
+  - Let's jump into sketching 
+  - Using POP
+  - Intro to Balsamiq
+- Iterating on your product with Metrics 
+  - Using the AARRR metrics framework
+  - Using the HEART metrics framework - part 1
+  - Using the HEART metrics framework - part 2
+- Technology for product managers 
+  - Understanding the front end, back end,and tech stacks
+  - Understanding APIs
 
 ## 4. I'm really busy so give me a really short version of the course
 ### Total time: 
