@@ -35,14 +35,36 @@ Once a company has developed a new product, the product goes through four main s
 - If you've looked at some of the articles about them lately, you can see ones like this, you know, hedge funds are dumping their stock.
 
 # 3. The Product Development process
-There are 7 phases that products go through while they're being developed:
+- Product development process lifecycle or product development lifecycle is the process that products go through when they're being developed.
+- There are 7 phases that products go through while they're being developed:  
+  - Conceive
+  - Plan
+  - Develop
+  - Iterate
+  - Launch
+  - Steady state
+  - Maintain or kill the product
+
 ### 1.Conceive
-- We collect user problems and brainstorm solutions
+- Collect user problems and brainstorm solutions
 - The biggest source of ideas is usually inside of the company
 ### 2.Plan
+- Market research on the ideas we got in phase 1 
+- Customer interviews
+- Roadmapping
+### 3. Develop
+- Make timelines and write our features
+- User stories, specs, estimations on very specific details
+- Setting the requirements
+### 4. Iterate
+- Finish the MVP or the early prototype
+- Test the assumptions that we've made
+- Use tools for testing different versions of the product
 
 # 4. Getting deeper into the Product Development Process
-
+### 5.
+### 6.
+### 7.
 
 # 5. What is "Lean product development"?
 
