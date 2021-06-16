@@ -7,9 +7,9 @@ Focus lectures belongs to own adventrue to save your time
 ## 1. I don't want a job as a PM, but I would like to learn the discipline of Product Management
 ### Total time: 6~ hours
 ### Lectures 
-- [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
-  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
-  - [Product Management vs Project Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#product-management-vs-project-management)
+- [Introduction to Product Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md)
+  - [What is a Product? ](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#what-is-a-product-)
+  - [Product Management vs Project Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#product-management-vs-project-management)
 - [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development)
   - [The four major phases of the Product Lifecycle](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#1-the-four-major-phases-of-the-product-lifecycle) 
   - [Product lifecycle phases: Real world examples](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#2-product-lifecycle-phases-real-world-examples)
@@ -72,11 +72,11 @@ Focus lectures belongs to own adventrue to save your time
 ## 2. I want to learn the essentials. Nothing extra
 ### Total time: 4~ hours
 ### Lectures 
-- [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
-  - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
-  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
-  - [Three different types of product manager roles](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#three-different-types-of-product-manager-roles)
-  - [Product Management vs Project Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#product-management-vs-project-management)
+- [Introduction to Product Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md)
+  - [What is a Product Manager?](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#what-is-a-product-manager)
+  - [What is a Product? ](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#what-is-a-product-)
+  - [Three different types of product manager roles](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#three-different-types-of-product-manager-roles)
+  - [Product Management vs Project Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#product-management-vs-project-management)
 - [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development)
   - [The four major phases of the Product Lifecycle](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#1-the-four-major-phases-of-the-product-lifecycle) 
   - [Product lifecycle phases: Real world examples](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#2-product-lifecycle-phases-real-world-examples)
@@ -132,7 +132,7 @@ Focus lectures belongs to own adventrue to save your time
 ## 3. I'm just browsing. Take me to the action!
 ### Total time:  2~ hours
 ### Lectures 
-- [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
+- [Introduction to Product Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md)
   - [What is "Lean product development"?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#5-what-is-lean-product-development)
   - [What is "Agile"?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#6-what-is-agile)
   - [What is Waterfall development?](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#9-what-is-waterfall-development)
@@ -160,9 +160,9 @@ Focus lectures belongs to own adventrue to save your time
 ## 4. I'm really busy so give me a really short version of the course
 ### Total time:   2~ hours
 ### Lectures 
-- [Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
-  - [What is a Product Manager?](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-manager)
-  - [What is a Product? ](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management#what-is-a-product-)
+- [Introduction to Product Management](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md)
+  - [What is a Product Manager?](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#what-is-a-product-manager)
+  - [What is a Product? ](https://github.com/techbasevietnam/Shopping-research-udemycourse/blob/main/Section%202:%20Introduction%20to%20Product%20Management.md#what-is-a-product-)
 - [Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development)
   - [The four major phases of the Product Lifecycle](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#1-the-four-major-phases-of-the-product-lifecycle) 
   - [The Product Development process](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development#3-the-product-development-process) 
