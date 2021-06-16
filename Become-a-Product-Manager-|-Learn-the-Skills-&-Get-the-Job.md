@@ -4,7 +4,7 @@
 
 [Section 2: Introduction to Product Management](https://github.com/tdao2021/udemycourse/wiki/Section-2:-Introduction-to-Product-Management)
 
-Section 3: Introduction to Product Development
+[Section 3: Introduction to Product Development](https://github.com/tdao2021/udemycourse/wiki/Section-3:-Introduction-to-Product-Development)
 
 Section 4: Ideas and User Needs
 
